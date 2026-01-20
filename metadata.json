@@ -1,0 +1,7 @@
+{
+  "name": "干了么 - 智能任务提醒",
+  "description": "一款基于AI语音识别的智能任务管理与提醒工具，支持自然语言解析，让记录和提醒变得简单高效。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
